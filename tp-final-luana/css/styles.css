@@ -1,0 +1,130 @@
+:root {
+    --color-primario: #000000;
+    --color: #450920;
+    --coloor:#386641;
+    --color-primario:#e7c1c5;
+    --color-corazon:#e29578;
+    --fuente: Courier New;
+}
+header{
+ background-color: var(--color-primario);
+ color: white;
+ padding: 24px 64px;
+ text-align: center;
+}
+
+.hero-contenido {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 300px;
+
+}
+
+body {
+    background-color: #ffffff;
+}
+
+h1 {
+    display: flex;
+    font-style: italic;
+    justify-content: center;
+    color: var(--color);
+   font-size:60px;
+}
+
+a{
+    display: flex;
+    color:var(--coloor);
+    font-size:23px;
+}
+
+h2{  
+    display: flex; 
+    font-size:25px;
+    color: var(--color);
+}
+
+.pregunta{
+    display: flex;
+    font-style:italic;
+    font-size:30px;
+}
+
+.p{
+    display: flex;
+    font-size : 20px;
+}
+.p::before{
+    content: "𖹭.";
+    color: var(--color-corazon);
+  position: left;
+  left:     0;
+}
+
+label {
+    display: flex;
+     flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+color: var(--color);
+ font-size:21px;
+}
+
+textarea {
+    display: flex;
+     flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.contacto{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    gap:10px;
+    padding-left: 40px;
+}
+
+main{
+    display: flex;
+    justify-content: space-between;
+    gap:20px;
+    padding-right: 20px;
+    padding-top: 20px;
+}
+
+.subtitulo{
+    display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+    font-family: var(--fuente) ;
+}
+
+
+
+#Productos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    width: 1200px;
+    height: 2000px;
+    gap: 30px;
+    padding: 20px;
+}
+article{
+    width: 300px;
+    height: 400px;
+}
